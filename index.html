@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>イラスト切り替え</title>
+  <link rel="icon" href="assets/apple.png" type="image/png">
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      box-sizing: border-box;
+      display: grid;
+      place-items: center;
+      padding: 1rem;
+      background: #f6f3ed;
+      font-family: system-ui, sans-serif;
+    }
+
+    main {
+      display: grid;
+      justify-items: center;
+      gap: 1.25rem;
+    }
+
+    img {
+      display: block;
+      max-inline-size: 100%;
+      block-size: auto;
+      border-radius: 1rem;
+    }
+
+    button {
+      min-block-size: 44px;
+      padding: 0.65rem 1.25rem;
+      border: 0;
+      border-radius: 0.65rem;
+      background: #224a3a;
+      color: #fff;
+      font: inherit;
+      cursor: pointer;
+    }
+
+    button:focus-visible {
+      outline: 3px solid #224a3a;
+      outline-offset: 4px;
+    }
+  </style>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <img id="illustration" src="assets/apple.png" alt="りんご" width="256" height="256">
+    <button id="next" type="button">次のイラスト</button>
+  </main>
+</body>
+</html>
